@@ -11,7 +11,7 @@ export default function AdminDashboard({ adminId }) {
   // ⭐ Popup state
   const [dueTask, setDueTask] = useState(null);
   const [showPopup, setShowPopup] = useState(false);
-  const [alarmAudio] = useState(() => new Audio("/alarm.mp3"));
+  const [alarmAudio] = useState(() => new Audio("/alert.mp3"));
 
   /* -------------------------------------------------------
       NO AUTO POPUP ON REFRESH — BACKEND WILL HANDLE TIMING
